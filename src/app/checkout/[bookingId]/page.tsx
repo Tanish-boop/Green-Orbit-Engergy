@@ -150,7 +150,7 @@ export default function CheckoutPage({ params }: CheckoutPageProps) {
         key: orderData.keyId,
         amount: orderData.amount,
         currency: orderData.currency,
-        name: 'Green Orbit Energy',
+        name: 'NEXGREEN RENEWABLE ENERGY PRIVATE LIMITED',
         description: 'Site Visit & Booking Fee',
         order_id: orderData.orderId,
         handler: async function (response: any) {
@@ -321,8 +321,8 @@ export default function CheckoutPage({ params }: CheckoutPageProps) {
         
         {/* Navigation Banner */}
         <div className="flex items-center justify-between mb-8">
-          <div className="text-2xl font-bold text-sky-600 tracking-tight">
-            Green Orbit <span className="text-slate-800">Energy</span>
+          <div className="text-2xl font-bold text-slate-900 tracking-tight flex items-center gap-2 cursor-pointer" onClick={() => router.push('/')}>
+            <img src="/logo.png?v=4" alt="NEXGREEN RENEWABLE ENERGY PRIVATE LIMITED Logo" className="h-10 w-auto object-contain" />
           </div>
           <div className="flex items-center gap-2 text-sm text-slate-500">
             <span>Bookings</span>

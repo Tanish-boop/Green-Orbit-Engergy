@@ -138,13 +138,23 @@ export async function POST(req: Request) {
     });
 
     response.cookies.set({
-      name: 'greenorbitenergy_session',
+      name: 'nexgreen_session',
       value: token,
       path: '/',
       httpOnly: true,
       secure: process.env.NODE_ENV === 'production',
       sameSite: 'lax',
       maxAge: 2 * 60 * 60, // 2 hours
+    });
+
+    response.cookies.set({
+      name: 'greenorbitenergy_session',
+      value: token,
+      path: '/',
+      httpOnly: true,
+      secure: process.env.NODE_ENV === 'production',
+      sameSite: 'lax',
+      maxAge: 2 * 60 * 60,
     });
 
     return response;

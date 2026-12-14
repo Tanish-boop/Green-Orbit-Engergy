@@ -185,8 +185,8 @@ export default function TechnicianPortal() {
       <header className="sticky top-0 z-40 bg-white border-b border-slate-200 px-6 py-4 shadow-sm">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-3 cursor-pointer" onClick={() => router.push('/')}>
-            <img src="/logo.png?v=2" alt="Green Orbit Energy Logo" className="h-14 md:h-16 w-auto object-contain transition-all duration-350" />
-            <span className="font-extrabold text-lg text-slate-905">Tech</span>
+            <img src="/logo.png?v=4" alt="NEXGREEN RENEWABLE ENERGY PRIVATE LIMITED Logo" className="h-14 md:h-16 w-auto object-contain transition-all duration-350" />
+            <span className="font-extrabold text-sm text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">Field Tech</span>
           </div>
 
           <div className="flex items-center gap-4">
@@ -504,12 +504,18 @@ export default function TechnicianPortal() {
       {/* Footer */}
       <footer className="bg-slate-900 text-slate-400 border-t border-slate-800 py-12 px-4 sm:px-6 text-center text-xs sm:text-sm mt-12 w-full">
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
-          <div className="flex items-center gap-4 text-left">
-            <img src="/logo-light.png?v=2" alt="Green Orbit Energy Logo" className="h-12 md:h-14 w-auto object-contain transition-all duration-300" />
-            <span className="text-slate-500">© 2026. Pune, Maharashtra, India.</span>
+          <div className="flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
+            <img src="/logo-light.png?v=4" alt="NEXGREEN RENEWABLE ENERGY PRIVATE LIMITED Logo" className="h-12 md:h-14 w-auto object-contain transition-all duration-300" />
+            <div className="space-y-0.5">
+              <p className="font-bold text-slate-200">NEXGREEN RENEWABLE ENERGY PRIVATE LIMITED</p>
+              <p className="text-[11px] text-emerald-400 font-medium">Govt. Approved CleanTech Startup • Pune, Maharashtra, India</p>
+              <p className="text-[11px] text-slate-500">© 2026 NEXGREEN RENEWABLE ENERGY PRIVATE LIMITED. All rights reserved.</p>
+            </div>
           </div>
 
           <div className="flex items-center gap-6 text-slate-400">
+            <a href="https://nexgreenrenew.com" className="hover:text-white transition-colors">Website</a>
+            <a href="mailto:support@nexgreenrenew.com" className="hover:text-white transition-colors">Support</a>
             <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
             <a href="#" className="hover:text-white transition-colors">Terms of Service</a>
           </div>

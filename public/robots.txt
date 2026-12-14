@@ -3,4 +3,4 @@ Allow: /
 Disallow: /admin/
 Disallow: /api/
 
-Sitemap: https://renewserv.com/sitemap.xml
+Sitemap: https://nexgreenrenew.com/sitemap.xml

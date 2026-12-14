@@ -144,7 +144,7 @@ export async function POST(req: Request) {
 
     // Access Token Cookie (15 mins as requested)
     response.cookies.set({
-      name: 'greenorbitenergy_session',
+      name: 'nexgreen_session',
       value: token,
       path: '/',
       httpOnly: true,
@@ -153,9 +153,20 @@ export async function POST(req: Request) {
       maxAge: 15 * 60, // 15 minutes
     });
 
+    // Backward-compatible fallback cookie
+    response.cookies.set({
+      name: 'greenorbitenergy_session',
+      value: token,
+      path: '/',
+      httpOnly: true,
+      secure: process.env.NODE_ENV === 'production',
+      sameSite: 'strict',
+      maxAge: 15 * 60,
+    });
+
     // Refresh Token Cookie (7 days)
     response.cookies.set({
-      name: 'greenorbitenergy_refresh',
+      name: 'nexgreen_refresh',
       value: refreshToken,
       path: '/',
       httpOnly: true,
@@ -196,6 +207,9 @@ export async function POST(req: Request) {
 }
 export async function DELETE() {
   const response = NextResponse.json({ success: true });
+  response.cookies.delete('nexgreen_session');
   response.cookies.delete('greenorbitenergy_session');
+  response.cookies.delete('nexgreen_refresh');
+  response.cookies.delete('greenorbitenergy_refresh');
   return response;
 }

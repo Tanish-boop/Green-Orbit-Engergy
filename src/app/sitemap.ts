@@ -1,7 +1,7 @@
 import { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = process.env.NEXT_PUBLIC_APP_URL || "https://greenorbitenergy.com";
+  const baseUrl = process.env.NEXT_PUBLIC_APP_URL || "https://nexgreenrenew.com";
   const areas = ["pune", "pcmc", "bavdhan", "india"];
   
   const areaSitemaps = areas.map((slug) => ({
@@ -20,6 +20,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/book`,
+      lastModified: new Date(),
+      changeFrequency: "weekly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/e-waste`,
       lastModified: new Date(),
       changeFrequency: "weekly",
       priority: 0.8,

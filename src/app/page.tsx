@@ -349,14 +349,14 @@ function LandingPageContent() {
 
         {/* Top Banner - always visible */}
         <div className="bg-slate-900 text-white text-center py-2 px-4 text-xs sm:text-sm font-medium">
-          ⚡ Solar Panel Cleaning, Health Checks &amp; Reinstallation in Pune &amp; PCMC. Book at just <strong className="text-amber-400 font-bold">₹99</strong>!
+          🏛️ <strong className="text-emerald-400 font-bold">Govt. Approved CleanTech Startup</strong> • NEXGREEN RENEWABLE ENERGY PRIVATE LIMITED • Solar Cleaning, Health Checks &amp; AMC in Pune &amp; PCMC. Book at just <strong className="text-amber-400 font-bold">₹99</strong>!
         </div>
 
 
       <header className="bg-white border-b border-slate-200 px-4 sm:px-6 py-3 shadow-sm">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-2 cursor-pointer" onClick={() => router.push('/')}>
-            <img src="/logo.png?v=2" alt="Green Orbit Energy Logo" className="h-14 w-auto object-contain" />
+            <img src="/logo.png?v=4" alt="NEXGREEN RENEWABLE ENERGY PRIVATE LIMITED Logo" className="h-14 w-auto object-contain" />
           </div>
 
           <nav className="hidden md:flex items-center gap-6 lg:gap-8">
@@ -969,14 +969,20 @@ function LandingPageContent() {
       </section>
 
       {/* Footer */}
-      <footer id="footer" className="bg-slate-900 text-slate-450 border-t border-slate-800 py-12 px-4 sm:px-6 text-center text-xs sm:text-sm">
+      <footer id="footer" className="bg-slate-900 text-slate-400 border-t border-slate-800 py-12 px-4 sm:px-6 text-xs sm:text-sm">
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
-          <div className="flex items-center gap-4">
-            <img src="/logo-light.png?v=2" alt="Green Orbit Energy Logo" className="h-12 w-auto object-contain" />
-            <span className="text-slate-500">© 2026. Pune, Maharashtra, India.</span>
+          <div className="flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
+            <img src="/logo-light.png?v=4" alt="NEXGREEN RENEWABLE ENERGY PRIVATE LIMITED Logo" className="h-12 w-auto object-contain" />
+            <div className="space-y-0.5">
+              <p className="font-bold text-slate-200">NEXGREEN RENEWABLE ENERGY PRIVATE LIMITED</p>
+              <p className="text-[11px] text-emerald-400 font-medium">Govt. Approved CleanTech Startup • Pune, Maharashtra, India</p>
+              <p className="text-[11px] text-slate-500">© 2026 NEXGREEN RENEWABLE ENERGY PRIVATE LIMITED. All rights reserved.</p>
+            </div>
           </div>
 
           <div className="flex items-center gap-6 text-slate-400">
+            <a href="https://nexgreenrenew.com" className="hover:text-white transition-colors">Website</a>
+            <a href="mailto:support@nexgreenrenew.com" className="hover:text-white transition-colors">Support</a>
             <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
             <a href="#" className="hover:text-white transition-colors">Terms of Service</a>
           </div>

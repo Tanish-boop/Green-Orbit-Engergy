@@ -205,13 +205,22 @@ export async function POST(req: NextRequest) {
 
       const response = NextResponse.json({ success: true, message: 'Mobile number verified successfully!' });
       response.cookies.set({
-        name: 'greenorbitenergy_session',
+        name: 'nexgreen_session',
         value: token,
         path: '/',
         httpOnly: true,
         secure: process.env.NODE_ENV === 'production',
         sameSite: 'lax',
         maxAge: 60 * 60 * 2, // 2 hours
+      });
+      response.cookies.set({
+        name: 'greenorbitenergy_session',
+        value: token,
+        path: '/',
+        httpOnly: true,
+        secure: process.env.NODE_ENV === 'production',
+        sameSite: 'lax',
+        maxAge: 60 * 60 * 2,
       });
 
       return response;

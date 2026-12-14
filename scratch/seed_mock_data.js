@@ -97,7 +97,7 @@ async function seed() {
     console.log("Root Owner created!");
 
     // 4. Create Standard Owner
-    const ownerEmail = 'operator@renewserv.com';
+    const ownerEmail = 'operator@nexgreenrenew.com';
     const ownerPhone = '9823456789';
     await prisma.user.create({
       data: {
@@ -116,7 +116,7 @@ async function seed() {
     console.log("Owner Operator created!");
 
     // 5. Create Technician
-    const techEmail = 'ramesh@renewserv.com';
+    const techEmail = 'ramesh@nexgreenrenew.com';
     const techPhone = '9123456780';
     const techUser = await prisma.user.create({
       data: {

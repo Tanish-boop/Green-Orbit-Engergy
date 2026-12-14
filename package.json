@@ -1,6 +1,7 @@
 {
-  "name": "greenorbitenergy-app",
-  "version": "0.1.0",
+  "name": "nexgreen-renewable-energy",
+  "version": "1.0.0",
+  "description": "NEXGREEN RENEWABLE ENERGY PRIVATE LIMITED - Official Web Platform & Operations Hub",
   "private": true,
   "scripts": {
     "dev": "next dev",

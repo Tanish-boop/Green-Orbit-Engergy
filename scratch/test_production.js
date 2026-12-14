@@ -64,7 +64,7 @@ async function runTests() {
 
   try {
     // 1. Clean up any existing test user if present
-    const testEmail = 'productiontest@renewserv.com';
+    const testEmail = 'productiontest@nexgreenrenew.com';
     const emailIndex = makeBlindIndex(testEmail);
     await prisma.user.deleteMany({ where: { emailIndex } });
 

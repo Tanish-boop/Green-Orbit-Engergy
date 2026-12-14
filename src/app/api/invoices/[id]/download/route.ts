@@ -194,8 +194,9 @@ export async function GET(
         <div class="invoice-box">
           <div class="header">
             <div>
-              <div class="company-logo">Green Orbit <span>Energy</span></div>
-              <p style="margin: 4px 0 0 0; font-size: 14px; color: #64748b;">Solar Maintenance & Cleaning Services</p>
+              <div class="company-logo">NexGreen <span>Renewable Energy</span></div>
+              <p style="margin: 4px 0 0 0; font-size: 13px; color: #16a34a; font-weight: bold;">NEXGREEN RENEWABLE ENERGY PRIVATE LIMITED</p>
+              <p style="margin: 2px 0 0 0; font-size: 12px; color: #64748b;">Govt. Approved CleanTech Startup</p>
             </div>
             <div>
               <div class="invoice-title">INVOICE</div>
@@ -222,7 +223,8 @@ export async function GET(
                   ${invoice.status === 'PAID' ? 'Paid' : 'Unpaid'}
                 </span>
               </div>
-              <p><strong>Green Orbit Energy PVT LTD</strong></p>
+              <p><strong>NEXGREEN RENEWABLE ENERGY PRIVATE LIMITED</strong></p>
+              <p style="font-size: 12px; color: #16a34a; font-weight: 600;">DPIIT / Govt. Recognized Startup</p>
               <p>GSTIN: 27AABCR9999P1Z8 (Clean Energy Code)</p>
               <p>Pune, Maharashtra, India</p>
             </div>
@@ -274,7 +276,7 @@ export async function GET(
           </div>
 
           <div class="footer">
-            <p>Thank you for choosing Green Orbit Energy. Let's power the future cleanly!</p>
+            <p>Thank you for choosing NEXGREEN RENEWABLE ENERGY PRIVATE LIMITED. Powering a sustainable future!</p>
             <p style="font-size: 11px; margin-top: 8px; color: #cbd5e1;">This is a computer-generated invoice. No physical signature is required.</p>
           </div>
         </div>
