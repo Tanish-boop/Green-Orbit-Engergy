@@ -577,7 +577,7 @@ export default function CustomerDashboard() {
                     </h3>
                   </div>
                   <span className="text-xs font-bold text-slate-500">
-                    ID: RNW-{activeBooking.createdAt.slice(2,4)}-{activeBooking.id.slice(0,5).toUpperCase()}
+                    ID: NEX-{activeBooking.createdAt.slice(2,4)}-{activeBooking.id.slice(0,5).toUpperCase()}
                   </span>
                 </div>
 
@@ -1071,7 +1071,7 @@ export default function CustomerDashboard() {
                       <div className="flex justify-between items-start">
                         <div>
                           <span className="text-[9px] font-bold text-slate-400 block uppercase">
-                            Booking ID: RNW-{booking.createdAt.slice(2,4)}-{booking.id.slice(0,5).toUpperCase()}
+                            Booking ID: NEX-{booking.createdAt.slice(2,4)}-{booking.id.slice(0,5).toUpperCase()}
                           </span>
                           <h3 className="font-extrabold text-slate-950 text-sm mt-0.5">
                             {getCleanServiceName(booking.serviceType)}
@@ -1630,7 +1630,7 @@ export default function CustomerDashboard() {
               <div>
                 <span className="text-[10px] font-bold text-slate-455 block">LIVE SERVICE TRACKER</span>
                 <h3 className="font-extrabold text-slate-900 text-sm mt-0.5">
-                  ID: RNW-{selectedBooking.createdAt.slice(2,4)}-{selectedBooking.id.slice(0,5).toUpperCase()}
+                  ID: NEX-{selectedBooking.createdAt.slice(2,4)}-{selectedBooking.id.slice(0,5).toUpperCase()}
                 </h3>
               </div>
               <button 

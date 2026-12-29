@@ -68,7 +68,7 @@ export async function POST(req: NextRequest) {
         } else {
           replyMessage = `📅 *Your Recent Bookings:* \n`;
           bookings.forEach((b, idx) => {
-            replyMessage += `\n*${idx + 1}. RNW-${b.id.slice(0, 8).toUpperCase()}*\n📅 Date: ${b.scheduledDate}\n⚡ Service: ${b.serviceType.replace('_', ' ')}\n🔔 Status: ${b.status}\n`;
+            replyMessage += `\n*${idx + 1}. NEX-${b.id.slice(0, 8).toUpperCase()}*\n📅 Date: ${b.scheduledDate}\n⚡ Service: ${b.serviceType.replace('_', ' ')}\n🔔 Status: ${b.status}\n`;
           });
           replyMessage += `\n👉 View Dashboard: ${appUrl}/dashboard`;
         }
@@ -109,7 +109,7 @@ export async function POST(req: NextRequest) {
             eta = 'In progress';
           }
 
-          replyMessage = `📦 *NexGreen Renewable Energy Live Status Tracker* 📦\n\n*Booking ID:* RNW-${booking.id.slice(0, 8).toUpperCase()}\n\n*Status:*\n${booking.status.replace(/_/g, ' ')}\n\n*Technician:*\n${techName} (${techRating.toFixed(1)} ★)\n\n*ETA:*\n${eta}\n\n👉 *Track Service:* ${appUrl}/dashboard?track=${booking.id}`;
+          replyMessage = `📦 *NexGreen Renewable Energy Live Status Tracker* 📦\n\n*Booking ID:* NEX-${booking.id.slice(0, 8).toUpperCase()}\n\n*Status:*\n${booking.status.replace(/_/g, ' ')}\n\n*Technician:*\n${techName} (${techRating.toFixed(1)} ★)\n\n*ETA:*\n${eta}\n\n👉 *Track Service:* ${appUrl}/dashboard?track=${booking.id}`;
         }
       } 
       else if (command === 'pay now' || command === 'pay') {
@@ -124,7 +124,7 @@ export async function POST(req: NextRequest) {
         if (!unpaidQuote) {
           replyMessage = `✅ You have no pending invoices or quotes awaiting advance payment. Good job!`;
         } else {
-          replyMessage = `💳 *Outstanding Bill Payment* 💳\n\nQuotation is ready for Booking ID: RNW-${unpaidQuote.bookingId.slice(0, 8).toUpperCase()}.\nTotal Payable: ₹${unpaidQuote.totalAmount.toFixed(2)}\n\n👉 *Approve & Pay:* ${appUrl}/dashboard`;
+          replyMessage = `💳 *Outstanding Bill Payment* 💳\n\nQuotation is ready for Booking ID: NEX-${unpaidQuote.bookingId.slice(0, 8).toUpperCase()}.\nTotal Payable: ₹${unpaidQuote.totalAmount.toFixed(2)}\n\n👉 *Approve & Pay:* ${appUrl}/dashboard`;
         }
       } 
       else if (command === 'invoice' || command.includes('download invoice')) {

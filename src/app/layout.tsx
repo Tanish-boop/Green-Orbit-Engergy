@@ -23,8 +23,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/logo.png",
-        width: 944,
-        height: 270,
+        width: 1156,
+        height: 794,
         alt: "NEXGREEN RENEWABLE ENERGY PRIVATE LIMITED Logo",
       },
     ],

@@ -149,8 +149,8 @@ export default function ReviewPage({ params }: ReviewPageProps) {
         
         {/* Navigation Banner */}
         <div className="flex items-center justify-between mb-12">
-          <div className="text-2xl font-bold text-sky-450 tracking-tight">
-            Renew<span className="text-slate-100">serv</span>
+          <div className="flex items-center">
+            <img src="/logo-light.png?v=4" alt="NEXGREEN RENEWABLE ENERGY PRIVATE LIMITED Logo" className="h-10 w-auto object-contain" />
           </div>
           <div className="flex items-center gap-2 text-sm text-slate-400">
             <span>Dashboard</span>

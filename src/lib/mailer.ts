@@ -99,7 +99,7 @@ export async function sendEmail({
 }
 
 export async function sendVerificationEmail(to: string, token: string) {
-  const subject = 'Verify Your Email Address – NexGreen Renewable Energy';
+  const subject = 'Verify Your Email Address – NEXGREEN RENEWABLE ENERGY PRIVATE LIMITED';
   
   let userName = 'Customer';
   try {
@@ -144,14 +144,14 @@ export async function sendVerificationEmail(to: string, token: string) {
 }
 
 export async function sendInvoiceEmail(to: string, invoiceNumber: string, amount: number, pdfUrl?: string) {
-  const subject = `Your NexGreen Renewable Energy Invoice: ${invoiceNumber}`;
-  const body = `Dear Customer,\n\nYour solar cleaning invoice is ready.\nInvoice Number: ${invoiceNumber}\nTotal Amount: ₹${amount.toFixed(2)}\n\nView details: ${pdfUrl || '#'}`;
+  const subject = `Your NEXGREEN RENEWABLE ENERGY PRIVATE LIMITED Invoice: ${invoiceNumber}`;
+  const body = `Dear Customer,\n\nYour solar service invoice from NEXGREEN RENEWABLE ENERGY PRIVATE LIMITED is ready.\nInvoice Number: ${invoiceNumber}\nTotal Amount: ₹${amount.toFixed(2)}\n\nView details: ${pdfUrl || 'https://nexgreenrenew.com/dashboard'}\n\nBest regards,\nTeam NexGreen Renewable Energy\nNEXGREEN RENEWABLE ENERGY PRIVATE LIMITED\n🌐 https://nexgreenrenew.com`;
   
   return await sendEmail({ to, subject, body });
 }
 
 export async function sendPasswordResetEmail(to: string, token: string) {
-  const subject = 'Reset Your NexGreen Renewable Energy Password';
+  const subject = 'Reset Your Password – NEXGREEN RENEWABLE ENERGY PRIVATE LIMITED';
 
   let userName = 'Customer';
   try {
